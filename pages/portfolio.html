@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Portfolio</title>
+            <link rel="stylesheet" href="../styles/style.css">
+    </head>
+    <body>
+            <div id="container">
+                <header>
+                    <h1 class="spooky">2 Eyed Jack</h1>
+                </header>
+                <nav>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="./connect.html">Connect</a></li>
+                        <li>
+                            <button id="themeButton" aria-label="Swap theme">
+                                <!--svg found online-->
+                                <svg width="16"
+                                    height="16"
+                                    viewBox="0 0 24 24"
+                                    fill="currentColor"
+                                    style="vertical-align: middle;"
+                                    role="img"
+                                    aria-label="Moon icon">
+                                    <path d="M21 15.5A9 9 0 0 1 8.5 3 9 9 0 1 0 21 15.5Z"/>
+                                </svg>
+                                <u>Light/Dark</u>
+                            </button>
+                        </li>
+                    </ul>
+                </nav>
+                <main>
+                    <h2>Portfolio</h2>
+                        <p>(more coming soon)</p>
+                        <section class="portfolio">
+                            <article class="project">
+                                <img src="../images/editing_sample.jpg" srcset="../images/editing_sample.jpg 1x, ../images/editing_sample_2x.jpg 2x" alt="Creased photo of a young woman, 1970s style">
+                                <div class="project-text">
+                                    <h3>Untitled</h3>
+                                    <p>A photo from a disposable camera you weren't supposed to find (1 of series)</p>
+                                    <p>2025 | Photography/Editing</p>
+                                </div>
+                            </article>
+                            <article class="project">
+                                <img src="../images/editing_sample_2.jpg" srcset="../images/editing_sample_2.jpg 1x, ../images/editing_sample_2_2x.jpg 2x" alt="Description of project 2">
+                                <div class="project-text">
+                                    <h3>Treehouse</h3>
+                                        <p>As above, so below</p>
+                                        <p>2025 | Photography/Editing</p>
+                                </div>
+                            </article>
+                            <article class="project">
+                                <div id="demo"></div>
+                                <div class="project-text">
+                                    <h3>Natural Selection</h3>
+                                        <p>Stills from a vegan short film about a sociopathic poacher with his own reality T.V. show</p>
+                                        <button id="nextButton">Next</button>
+                                        <br><br>
+                                        <p>2026 | Videography/Editing</p>
+                                </div>
+                            </article>
+                            <article class="project">
+                                <img src="../images/iron_and_horse.jpeg" srcset="../images/iron_and_horse.jpeg 1x, ../images/iron_and_horse_2x.jpeg 2x" alt="Iron and Horse 50th Anniversary Poster">
+                                <div class="project-text">
+                                    <h3>Iron and Horse 50th Anniversary Poster*</h3>
+                                    <p>50th anniversary poster for Karl Bardosh's 1975 AFI film shot by Vilmos Zsigmond</p>
+                                    <p id="mobileEnd">Graphic Design | 2025</p>
+                                </div>
+                            </article>
+                        </section>
+                </main>
+                <footer>
+                    <p id="mobileEnd2"><em>© 2026</em></p>
+                </footer>
+            </div>
+            <script src="../scripts/article_script.js"></script>
+    </body>
+</html>
